@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f1117,50:1a1d26,100:2a1d3d&height=160&section=header" />
-
 <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=26&duration=3000&pause=1200&color=A99BFF&center=true&vCenter=true&width=600&lines=Anastasiya+Smoler;Full-Stack+Web+Developer" />
 
 <p>
@@ -130,11 +128,3 @@ Coursework and exercises from Rolling Scopes School's React program.
 
 </td></tr>
 </table>
-
-<br>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2a1d3d,50:1a1d26,100:0f1117&height=110&section=footer" />
-
-</div>
